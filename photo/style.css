@@ -1,0 +1,153 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle, #302044, #070817);
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* INTRO PAGE */
+
+.intro {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+  animation: fadeIn 1.5s;
+}
+
+.moon {
+  font-size: 75px;
+  margin-bottom: 20px;
+  animation: float 3s infinite ease-in-out;
+}
+
+.small {
+  color: #ffacd5;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.intro h1 {
+  font-size: 38px;
+  color: #ffafd3;
+  margin: 22px 0;
+  text-shadow: 0 0 20px #ff69b4;
+}
+
+.intro p {
+  color: #ddd;
+  line-height: 1.8;
+}
+
+.letter {
+  font-size: 65px;
+  margin: 25px;
+  animation: heartbeat 1.5s infinite;
+}
+
+.quote {
+  margin: 10px 0 30px;
+}
+
+button {
+  padding: 15px 28px;
+  border: none;
+  border-radius: 40px;
+  color: white;
+  background: linear-gradient(90deg,#f65eaa,#946bff);
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 0 25px #f65eaa66;
+}
+
+.bottom {
+  position: absolute;
+  bottom: 20px;
+  color: #aaa;
+  font-size: 12px;
+}
+
+/* ANIMATION PAGE */
+
+.animation-page {
+  display: none;
+  min-height: 100vh;
+  padding: 25px 10px;
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.animation-page h2 {
+  color: #ffb2d7;
+  margin: 12px;
+}
+
+.subtitle {
+  color: #c9c4dc;
+  font-size: 13px;
+}
+
+canvas {
+  display: block;
+  width: min(94vw, 420px);
+  height: auto;
+  margin: 15px auto;
+  border-radius: 15px;
+}
+
+#message {
+  display: none;
+  color: #ffd5e8;
+  line-height: 1.8;
+  margin: 12px;
+  animation: fadeIn 2s;
+}
+
+#replay {
+  display: none;
+  margin-top: 15px;
+}
+
+@keyframes float {
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.15); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+canvas {
+  width: min(94vw, 420px);
+  height: auto;
+  display: block;
+  image-rendering: auto;
+}
+
+.animation-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+#particleCanvas {
+  background: #080817;
+  border-radius: 18px;
+  box-shadow: 0 0 30px #ff69ad33;
+}
